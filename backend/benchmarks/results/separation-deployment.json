@@ -1,0 +1,27 @@
+{
+  "frontend": "http://localhost:8000",
+  "backend": "http://localhost:8002",
+  "checks": {
+    "vue_html": true,
+    "hashed_asset_cache": true,
+    "missing_asset_404": true,
+    "proxied_health": true,
+    "proxied_register_login": true,
+    "authenticated_api_proxy": true,
+    "backend_has_no_frontend": true,
+    "backend_docs": true,
+    "credential_initializer_preserves_master_key": true,
+    "offline_build_target": true,
+    "production_image_excludes_test_translator": true
+  },
+  "browser_regression": {
+    "passed": 7,
+    "frontend": "Vite 18090",
+    "backend": "FastAPI 18086 + MySQL/Redis/Celery + explicit FakeTranslator"
+  },
+  "python_regression": {
+    "passed": 34,
+    "deselected": 9
+  },
+  "verified_at": "2026-12-03T14:56:33.673007+08:00"
+}

@@ -1,0 +1,23 @@
+{
+  "translator": "FakeTranslator (offline copy only)",
+  "health": {
+    "status": "ok",
+    "translator": "fake"
+  },
+  "swagger_status": 200,
+  "openapi_status": 200,
+  "task_status": "SUCCESS",
+  "attempts": 1,
+  "reused": true,
+  "download_bytes": 431,
+  "sse_success": true,
+  "metrics": {
+    "tasks": {
+      "SUCCESS": 1
+    },
+    "execution_seconds": 0.10586039199552033,
+    "cache_hits": 1,
+    "failure_reasons": {},
+    "success_rate": 1.0
+  }
+}

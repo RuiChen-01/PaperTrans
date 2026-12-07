@@ -1,0 +1,64 @@
+[project]
+name = "papertrans"
+version = "0.1.0"
+description = "Asynchronous academic PDF translation backend"
+readme = "README.md"
+authors = [
+    { name = "ruichen" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic>=1.14,<2",
+    "celery[redis]>=5.4,<6",
+    "cryptography>=44,<52",
+    "fastapi>=0.121,<1",
+    "httpx>=0.28,<0.30",
+    "pwdlib[argon2]>=0.2,<1",
+    "pydantic-settings>=2.7,<3",
+    "pyjwt>=2.10,<3",
+    "pymysql[rsa]>=1.1,<2",
+    "pypdf>=5,<7",
+    "python-multipart>=0.0.20,<1",
+    "redis>=5,<7",
+    "sqlalchemy>=2.0,<2.1",
+    "uvicorn[standard]>=0.34,<1",
+]
+
+[tool.uv.build-backend]
+module-name = "app"
+module-root = ""
+
+[tool.ruff]
+line-length = 100
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["services: real MySQL and Redis integration", "real_engine: opt-in paid real engine test"]
+
+[project.optional-dependencies]
+engine = [
+    "pdf2zh==1.9.11",
+    "tencentcloud-sdk-python-tmt==3.0.1353",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "fakeredis>=2.41.0",
+    "httpx>=0.29.0",
+    "locust>=2.48.0",
+    "pytest>=9.2.0",
+    "pytest-timeout>=2.4.0",
+    "ruff>=0.17.6",
+]

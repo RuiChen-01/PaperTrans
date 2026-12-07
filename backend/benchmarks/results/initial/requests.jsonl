@@ -1,0 +1,646 @@
+{"scenario": "cache_hit", "concurrency": 10, "user": 0, "repetition": 0, "ms": 371.579999999085, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 0, "repetition": 1, "ms": 22.85709999705432, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 2, "repetition": 0, "ms": 2192.6416999995126, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 2, "repetition": 1, "ms": 22.206300003745127, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 3, "repetition": 0, "ms": 2267.2280999977374, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 3, "repetition": 1, "ms": 26.86810000159312, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 1, "repetition": 0, "ms": 2308.5059999939403, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 4, "repetition": 0, "ms": 2317.97170000209, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 1, "repetition": 1, "ms": 25.899899999785703, "status": 409}
+{"scenario": "cache_hit", "concurrency": 10, "user": 5, "repetition": 0, "ms": 2337.590099996305, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 4, "repetition": 1, "ms": 33.45859999535605, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 5, "repetition": 1, "ms": 23.97479999490315, "status": 409}
+{"scenario": "cache_hit", "concurrency": 10, "user": 6, "repetition": 0, "ms": 2365.224599998328, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 6, "repetition": 1, "ms": 25.047600000107195, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 8, "repetition": 0, "ms": 2430.8577999981935, "status": 409}
+{"scenario": "cache_hit", "concurrency": 10, "user": 7, "repetition": 0, "ms": 2440.038299995649, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 7, "repetition": 1, "ms": 20.337200003268663, "status": 409}
+{"scenario": "cache_hit", "concurrency": 10, "user": 8, "repetition": 1, "ms": 29.61209999921266, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 9, "repetition": 0, "ms": 4467.199299993808, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 10, "user": 9, "repetition": 1, "ms": 27.150800000526942, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 3, "repetition": 0, "ms": 531.2147999939043, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 2, "repetition": 0, "ms": 534.5787999976892, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 1, "repetition": 0, "ms": 536.8476999938139, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 19, "repetition": 0, "ms": 552.8643999932683, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 15, "repetition": 0, "ms": 555.973599999561, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 20, "repetition": 0, "ms": 569.4756000011694, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 16, "repetition": 0, "ms": 575.8139999961713, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 22, "repetition": 0, "ms": 588.5902000009082, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 21, "repetition": 0, "ms": 592.8712000022642, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 24, "repetition": 0, "ms": 606.943599996157, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 23, "repetition": 0, "ms": 612.4577999944449, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 26, "repetition": 0, "ms": 624.8019999984535, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 25, "repetition": 0, "ms": 637.8028999970411, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 28, "repetition": 0, "ms": 649.2652999950224, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 27, "repetition": 0, "ms": 651.8645999967703, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 3, "repetition": 1, "ms": 141.09470000403235, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 29, "repetition": 0, "ms": 676.5054000061355, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 1, "repetition": 1, "ms": 150.63540000119247, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 19, "repetition": 1, "ms": 145.5610999983037, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 2, "repetition": 1, "ms": 172.4824000048102, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 20, "repetition": 1, "ms": 146.46439999341965, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 15, "repetition": 1, "ms": 170.2581999998074, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 16, "repetition": 1, "ms": 168.11610000149813, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 22, "repetition": 1, "ms": 155.71300000010524, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 24, "repetition": 1, "ms": 149.09340000303928, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 21, "repetition": 1, "ms": 173.33910000161268, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 26, "repetition": 1, "ms": 151.70629999920493, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 23, "repetition": 1, "ms": 168.2890000010957, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 25, "repetition": 1, "ms": 155.85880000435282, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 28, "repetition": 1, "ms": 153.86540000326931, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 29, "repetition": 1, "ms": 136.11880000098608, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 27, "repetition": 1, "ms": 162.12069999892265, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 4, "repetition": 0, "ms": 2176.515599996492, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 4, "repetition": 1, "ms": 24.243600004410837, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 6, "repetition": 0, "ms": 2307.6039999941713, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 7, "repetition": 0, "ms": 2308.088099998713, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 8, "repetition": 0, "ms": 2314.391699997941, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 7, "repetition": 1, "ms": 24.974200001452118, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 8, "repetition": 1, "ms": 22.6323999959277, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 6, "repetition": 1, "ms": 34.63519999786513, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 0, "repetition": 0, "ms": 2349.0374000029988, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 5, "repetition": 0, "ms": 2355.2528000000166, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 9, "repetition": 0, "ms": 2356.0925999991014, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 0, "repetition": 1, "ms": 33.44769999966957, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 9, "repetition": 1, "ms": 24.33230000315234, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 5, "repetition": 1, "ms": 27.43469999404624, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 10, "repetition": 0, "ms": 2390.4844999997295, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 10, "repetition": 1, "ms": 23.085600005288143, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 11, "repetition": 0, "ms": 2477.688200000557, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 11, "repetition": 1, "ms": 22.628500002610963, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 13, "repetition": 0, "ms": 2522.4889000019175, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 12, "repetition": 0, "ms": 2538.433099995018, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 13, "repetition": 1, "ms": 19.35800000501331, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 17, "repetition": 0, "ms": 2563.9738000027137, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 12, "repetition": 1, "ms": 30.012299997906666, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 14, "repetition": 0, "ms": 2568.3754999990924, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 18, "repetition": 0, "ms": 2582.444300001953, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 14, "repetition": 1, "ms": 28.727500000968575, "status": 409}
+{"scenario": "cache_hit", "concurrency": 30, "user": 17, "repetition": 1, "ms": 36.96769999805838, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 30, "user": 18, "repetition": 1, "ms": 26.63679999386659, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 0, "repetition": 0, "ms": 573.3877000020584, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 2, "repetition": 0, "ms": 574.4207999960054, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 3, "repetition": 0, "ms": 575.1949999976205, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 1, "repetition": 0, "ms": 580.5056000026525, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 4, "repetition": 0, "ms": 582.9968999969424, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 16, "repetition": 0, "ms": 606.9255000038538, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 18, "repetition": 0, "ms": 610.6111999979476, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 15, "repetition": 0, "ms": 612.1149000027799, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 17, "repetition": 0, "ms": 614.630500000203, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 19, "repetition": 0, "ms": 614.985300002445, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 21, "repetition": 0, "ms": 639.280499999586, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 23, "repetition": 0, "ms": 642.5378000058117, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 20, "repetition": 0, "ms": 644.7467000034521, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 24, "repetition": 0, "ms": 645.7938000021386, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 22, "repetition": 0, "ms": 646.8148999992991, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 25, "repetition": 0, "ms": 667.7077000058489, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 27, "repetition": 0, "ms": 670.4380999944988, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 26, "repetition": 0, "ms": 677.1787000034237, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 28, "repetition": 0, "ms": 685.3350000019418, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 29, "repetition": 0, "ms": 703.383500003838, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 31, "repetition": 0, "ms": 708.9025000022957, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 30, "repetition": 0, "ms": 716.321899999457, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 33, "repetition": 0, "ms": 730.7940000027884, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 32, "repetition": 0, "ms": 735.9456999984104, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 34, "repetition": 0, "ms": 751.859299998614, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 35, "repetition": 0, "ms": 767.5823000026867, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 36, "repetition": 0, "ms": 779.3108999976539, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 38, "repetition": 0, "ms": 791.2836999967112, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 37, "repetition": 0, "ms": 808.0006000018329, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 39, "repetition": 0, "ms": 824.4029999987106, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 40, "repetition": 0, "ms": 827.18179999938, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 41, "repetition": 0, "ms": 845.294400001876, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 42, "repetition": 0, "ms": 871.8134000009741, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 43, "repetition": 0, "ms": 885.6993000008515, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 44, "repetition": 0, "ms": 888.7831999963964, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 45, "repetition": 0, "ms": 903.7891000043601, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 46, "repetition": 0, "ms": 921.3117000035709, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 47, "repetition": 0, "ms": 924.7052999999141, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 48, "repetition": 0, "ms": 936.2447000021348, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 49, "repetition": 0, "ms": 962.7239000037662, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 0, "repetition": 1, "ms": 430.3104000064195, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 2, "repetition": 1, "ms": 432.7608999956283, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 3, "repetition": 1, "ms": 453.5957000043709, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 1, "repetition": 1, "ms": 464.1226000021561, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 4, "repetition": 1, "ms": 462.7995999981067, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 16, "repetition": 1, "ms": 448.9925999951083, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 18, "repetition": 1, "ms": 451.57800000015413, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 17, "repetition": 1, "ms": 456.24250000400934, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 15, "repetition": 1, "ms": 462.3874999961117, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 21, "repetition": 1, "ms": 439.76029999612365, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 23, "repetition": 1, "ms": 441.2030000021332, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 20, "repetition": 1, "ms": 446.41869999759365, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 19, "repetition": 1, "ms": 476.646899995103, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 22, "repetition": 1, "ms": 450.33110000076704, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 27, "repetition": 1, "ms": 433.5789999968256, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 25, "repetition": 1, "ms": 438.3354000019608, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 24, "repetition": 1, "ms": 461.56380000320496, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 28, "repetition": 1, "ms": 431.7601000002469, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 30, "repetition": 1, "ms": 402.06319999560947, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 26, "repetition": 1, "ms": 442.10559999919496, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 29, "repetition": 1, "ms": 423.72310000064317, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 31, "repetition": 1, "ms": 420.1002000045264, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 32, "repetition": 1, "ms": 398.4649000049103, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 33, "repetition": 1, "ms": 405.5009000003338, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 34, "repetition": 1, "ms": 392.8961000056006, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 35, "repetition": 1, "ms": 379.593699995894, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 36, "repetition": 1, "ms": 368.67979999806266, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 38, "repetition": 1, "ms": 363.1896000006236, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 39, "repetition": 1, "ms": 338.57800000259886, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 40, "repetition": 1, "ms": 337.18380000209436, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 37, "repetition": 1, "ms": 357.4531000049319, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 42, "repetition": 1, "ms": 300.25000000023283, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 41, "repetition": 1, "ms": 330.5952000009711, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 43, "repetition": 1, "ms": 295.4788000060944, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 44, "repetition": 1, "ms": 294.3890999958967, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 46, "repetition": 1, "ms": 255.56199999846285, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 45, "repetition": 1, "ms": 273.38260000396986, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 47, "repetition": 1, "ms": 255.5925000051502, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 48, "repetition": 1, "ms": 245.97910000011325, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 49, "repetition": 1, "ms": 223.4528999979375, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 5, "repetition": 0, "ms": 2237.073299998883, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 5, "repetition": 1, "ms": 23.351700001512654, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 7, "repetition": 0, "ms": 2453.5270999986096, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 11, "repetition": 0, "ms": 2455.395700002555, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 6, "repetition": 0, "ms": 2457.480299999588, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 9, "repetition": 0, "ms": 2461.9630000015604, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 6, "repetition": 1, "ms": 28.976900000998285, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 9, "repetition": 1, "ms": 25.132000002486166, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 11, "repetition": 1, "ms": 31.26229999907082, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 7, "repetition": 1, "ms": 35.84039999986999, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 10, "repetition": 0, "ms": 2564.471899997443, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 8, "repetition": 0, "ms": 2585.291399998823, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 12, "repetition": 0, "ms": 2596.588399996108, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 13, "repetition": 0, "ms": 2597.2533999956795, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 10, "repetition": 1, "ms": 38.10650000377791, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 14, "repetition": 0, "ms": 2613.2320999968215, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 8, "repetition": 1, "ms": 39.69399999914458, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 12, "repetition": 1, "ms": 31.90119999635499, "status": 409}
+{"scenario": "cache_hit", "concurrency": 50, "user": 13, "repetition": 1, "ms": 39.05460000532912, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 50, "user": 14, "repetition": 1, "ms": 24.249100002634805, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 1, "repetition": 0, "ms": 632.8289999946719, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 0, "repetition": 0, "ms": 640.3530000025057, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 2, "repetition": 0, "ms": 642.6894000032917, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 3, "repetition": 0, "ms": 643.2505999982823, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 4, "repetition": 0, "ms": 646.4533999969717, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 16, "repetition": 0, "ms": 678.1663000001572, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 15, "repetition": 0, "ms": 681.6709999984596, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 19, "repetition": 0, "ms": 684.9657999991905, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 17, "repetition": 0, "ms": 687.1595999982674, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 27, "repetition": 0, "ms": 687.9147999934503, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 21, "repetition": 0, "ms": 758.1661000003805, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 22, "repetition": 0, "ms": 760.2100000003702, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 20, "repetition": 0, "ms": 2597.8010000035283, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 23, "repetition": 0, "ms": 2599.2072000008193, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 24, "repetition": 0, "ms": 30619.65140000393, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 30, "repetition": 0, "ms": 30672.437000001082, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 31, "repetition": 0, "ms": 30680.739499999618, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 32, "repetition": 0, "ms": 30692.4799000044, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 33, "repetition": 0, "ms": 30695.30400000076, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 34, "repetition": 0, "ms": 30698.352100000193, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 36, "repetition": 0, "ms": 30701.936999997997, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 35, "repetition": 0, "ms": 30703.733700000157, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 25, "repetition": 0, "ms": 30727.878900004725, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 39, "repetition": 0, "ms": 32625.223200004257, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 38, "repetition": 0, "ms": 32627.328399998078, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 18, "repetition": 0, "ms": 60653.97930000472, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 28, "repetition": 0, "ms": 60665.79510000156, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 26, "repetition": 0, "ms": 60673.04680000234, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 40, "repetition": 0, "ms": 60676.75600000075, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 42, "repetition": 0, "ms": 60677.9452999981, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 43, "repetition": 0, "ms": 60682.792500003416, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 44, "repetition": 0, "ms": 60683.84150000202, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 45, "repetition": 0, "ms": 60696.47529999929, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 47, "repetition": 0, "ms": 60703.2371000023, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 46, "repetition": 0, "ms": 60704.85749999352, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 48, "repetition": 0, "ms": 60705.760799995915, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 29, "repetition": 0, "ms": 60716.34030000132, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 50, "repetition": 0, "ms": 60713.54750000319, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 54, "repetition": 0, "ms": 60713.69879999838, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 53, "repetition": 0, "ms": 60715.77819999948, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 55, "repetition": 0, "ms": 60716.49279999838, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 57, "repetition": 0, "ms": 60717.3432999989, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 52, "repetition": 0, "ms": 60719.28470000421, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 51, "repetition": 0, "ms": 60720.49690000131, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 56, "repetition": 0, "ms": 60727.634700000635, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 58, "repetition": 0, "ms": 60731.57390000415, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 59, "repetition": 0, "ms": 60737.80999999872, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 60, "repetition": 0, "ms": 60738.436899999215, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 66, "repetition": 0, "ms": 60737.68160000327, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 63, "repetition": 0, "ms": 60739.25050000253, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 61, "repetition": 0, "ms": 60745.09299999772, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 64, "repetition": 0, "ms": 60745.20740000298, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 65, "repetition": 0, "ms": 60751.24109999888, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 68, "repetition": 0, "ms": 60752.01630000083, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 69, "repetition": 0, "ms": 60752.565000002505, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 67, "repetition": 0, "ms": 60753.39169999643, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 71, "repetition": 0, "ms": 60754.07029999769, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 62, "repetition": 0, "ms": 60756.70530000207, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 12, "repetition": 0, "ms": 60770.85939999961, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 70, "repetition": 0, "ms": 60760.648700001184, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 13, "repetition": 0, "ms": 60772.67350000329, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 10, "repetition": 0, "ms": 60781.13780000422, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 6, "repetition": 0, "ms": 60784.13339999679, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 8, "repetition": 0, "ms": 60788.559100001294, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 5, "repetition": 0, "ms": 60791.276500000095, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 9, "repetition": 0, "ms": 60795.93780000141, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 7, "repetition": 0, "ms": 60802.51649999991, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 11, "repetition": 0, "ms": 60801.97069999849, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 82, "repetition": 0, "ms": 60788.54529999808, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 83, "repetition": 0, "ms": 60800.97670000396, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 87, "repetition": 0, "ms": 60800.96000000049, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 81, "repetition": 0, "ms": 60805.505399999674, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 89, "repetition": 0, "ms": 60802.74269999791, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 84, "repetition": 0, "ms": 60805.24650000007, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 86, "repetition": 0, "ms": 60805.77759999869, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 85, "repetition": 0, "ms": 60807.03540000104, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 14, "repetition": 0, "ms": 60830.65859999624, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 88, "repetition": 0, "ms": 60820.67989999632, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 93, "repetition": 0, "ms": 60833.36579999741, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 94, "repetition": 0, "ms": 60834.05900000071, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 95, "repetition": 0, "ms": 60837.99320000253, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 96, "repetition": 0, "ms": 60838.75519999856, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 97, "repetition": 0, "ms": 60843.77839999797, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 74, "repetition": 0, "ms": 60856.576099999074, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 41, "repetition": 0, "ms": 60867.98380000255, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 49, "repetition": 0, "ms": 60870.58510000497, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 99, "repetition": 0, "ms": 60859.97380000481, "status": 503}
+{"scenario": "cache_hit", "concurrency": 100, "user": 75, "repetition": 0, "ms": 60878.51510000473, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 78, "repetition": 0, "ms": 60879.01399999828, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 76, "repetition": 0, "ms": 60880.77769999654, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 72, "repetition": 0, "ms": 60885.37009999709, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 79, "repetition": 0, "ms": 60893.130600001314, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 77, "repetition": 0, "ms": 60894.733900000574, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 80, "repetition": 0, "ms": 60895.98719999776, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 91, "repetition": 0, "ms": 60894.75270000548, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 90, "repetition": 0, "ms": 60900.438399999985, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 92, "repetition": 0, "ms": 60900.955899996916, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 98, "repetition": 0, "ms": 60935.405200005334, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 0, "repetition": 1, "ms": 60321.24940000358, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 1, "repetition": 1, "ms": 60328.8845000061, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 2, "repetition": 1, "ms": 60322.31950000278, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 3, "repetition": 1, "ms": 60344.772500000545, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 4, "repetition": 1, "ms": 60347.06410000217, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 15, "repetition": 1, "ms": 60309.635600002366, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 16, "repetition": 1, "ms": 60313.48889999936, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 19, "repetition": 1, "ms": 60308.932599997206, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 27, "repetition": 1, "ms": 60308.1033999988, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 21, "repetition": 1, "ms": 60250.70229999983, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 44, "repetition": 1, "ms": 323.35020000027725, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 17, "repetition": 1, "ms": 60326.75420000305, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 22, "repetition": 1, "ms": 60257.18390000111, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 35, "repetition": 1, "ms": 30331.28179999767, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 23, "repetition": 1, "ms": 58443.39590000163, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 24, "repetition": 1, "ms": 30423.392600001534, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 36, "repetition": 1, "ms": 30357.556200004183, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 57, "repetition": 1, "ms": 357.7285999999731, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 25, "repetition": 1, "ms": 30353.707099995518, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 55, "repetition": 1, "ms": 362.68700000073295, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 33, "repetition": 1, "ms": 30389.287300000433, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 34, "repetition": 1, "ms": 30392.975900002057, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 30, "repetition": 1, "ms": 30420.664000004763, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 51, "repetition": 1, "ms": 375.7569000008516, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 18, "repetition": 1, "ms": 456.22549999825424, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 38, "repetition": 1, "ms": 28481.60609999468, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 28, "repetition": 1, "ms": 445.7750000001397, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 26, "repetition": 1, "ms": 456.4518000042881, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 42, "repetition": 1, "ms": 455.7725999984541, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 40, "repetition": 1, "ms": 458.2090000039898, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 43, "repetition": 1, "ms": 466.55070000269916, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 71, "repetition": 1, "ms": 415.50119999737944, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 20, "repetition": 1, "ms": 58582.28090000193, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 45, "repetition": 1, "ms": 480.27949999959674, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 47, "repetition": 1, "ms": 474.38230000261683, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 29, "repetition": 1, "ms": 473.1086000028881, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 48, "repetition": 1, "ms": 482.3233999995864, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 50, "repetition": 1, "ms": 477.18499999609776, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 54, "repetition": 1, "ms": 481.3806000020122, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 12, "repetition": 1, "ms": 432.9989000034402, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 32, "repetition": 1, "ms": 30516.69039999979, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 6, "repetition": 1, "ms": 443.61249999928987, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 52, "repetition": 1, "ms": 507.21019999764394, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 39, "repetition": 1, "ms": 28603.961300002993, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 56, "repetition": 1, "ms": 505.8333999986644, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 83, "repetition": 1, "ms": 442.8288999988581, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 58, "repetition": 1, "ms": 525.4401999991387, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 59, "repetition": 1, "ms": 520.8914000031655, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 63, "repetition": 1, "ms": 524.4593999959761, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 66, "repetition": 1, "ms": 525.9642000019085, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 61, "repetition": 1, "ms": 522.0427000022028, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 64, "repetition": 1, "ms": 524.3812999979127, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 68, "repetition": 1, "ms": 523.5289999982342, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 65, "repetition": 1, "ms": 525.1926999990246, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 69, "repetition": 1, "ms": 529.1154000005918, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 67, "repetition": 1, "ms": 542.7362999980687, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 46, "repetition": 1, "ms": 596.7214999982389, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 62, "repetition": 1, "ms": 543.8214999958291, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 53, "repetition": 1, "ms": 592.5839000046835, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 70, "repetition": 1, "ms": 564.6138999945833, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 10, "repetition": 1, "ms": 562.3123999976087, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 13, "repetition": 1, "ms": 574.6290999959456, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 11, "repetition": 1, "ms": 551.7300999999861, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 60, "repetition": 1, "ms": 606.7146999994293, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 82, "repetition": 1, "ms": 551.930599998741, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 87, "repetition": 1, "ms": 539.6160000018426, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 81, "repetition": 1, "ms": 539.9054000008618, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 89, "repetition": 1, "ms": 543.7975999957416, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 93, "repetition": 1, "ms": 538.2666999939829, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 84, "repetition": 1, "ms": 569.1710000028252, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 86, "repetition": 1, "ms": 571.940200003155, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 88, "repetition": 1, "ms": 557.0086000006995, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 96, "repetition": 1, "ms": 547.6741000020411, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 41, "repetition": 1, "ms": 539.7359000053257, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 97, "repetition": 1, "ms": 550.2971000023535, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 74, "repetition": 1, "ms": 545.8278000005521, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 99, "repetition": 1, "ms": 534.5863999973517, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 49, "repetition": 1, "ms": 540.0070000032429, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 79, "repetition": 1, "ms": 526.5150999985053, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 75, "repetition": 1, "ms": 543.1253999995533, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 72, "repetition": 1, "ms": 539.8400999984005, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 78, "repetition": 1, "ms": 552.4675999986357, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 77, "repetition": 1, "ms": 538.2319999989704, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 80, "repetition": 1, "ms": 537.3648999957368, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 76, "repetition": 1, "ms": 553.9443000016036, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 98, "repetition": 1, "ms": 495.3777999980957, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 92, "repetition": 1, "ms": 531.7030000005616, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 91, "repetition": 1, "ms": 538.4389999962877, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 90, "repetition": 1, "ms": 533.2507000057376, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 37, "repetition": 0, "ms": 62711.600599999656, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 37, "repetition": 1, "ms": 17.912899995280895, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 73, "repetition": 0, "ms": 62749.22510000033, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 73, "repetition": 1, "ms": 24.90879999822937, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 9, "repetition": 1, "ms": 2539.411599995219, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 5, "repetition": 1, "ms": 2546.2459000045783, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 8, "repetition": 1, "ms": 2548.360100001446, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 7, "repetition": 1, "ms": 2535.5858000039007, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 31, "repetition": 1, "ms": 32664.780200000678, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 95, "repetition": 1, "ms": 2494.6334999985993, "status": 202, "task_id": "0e537be2-74ab-40cd-bfd5-58d49f66ad41"}
+{"scenario": "cache_hit", "concurrency": 100, "user": 14, "repetition": 1, "ms": 2565.7409000050393, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 94, "repetition": 1, "ms": 2543.799200000649, "status": 409}
+{"scenario": "cache_hit", "concurrency": 100, "user": 85, "repetition": 1, "ms": 2573.374600004172, "status": 409}
+{"scenario": "cache_miss", "concurrency": 10, "user": 0, "repetition": 0, "ms": 322.1637000024202, "status": 202, "task_id": "ace694eb-c987-4577-af4c-58f7d9c6de0d"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 2, "repetition": 0, "ms": 328.2011000046623, "status": 202, "task_id": "36e5bf39-02d0-4d2f-803c-32e0c531fc74"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 3, "repetition": 0, "ms": 352.6329000014812, "status": 202, "task_id": "fe7a41b3-7d8a-4f92-a668-a2dfcb94f803"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 1, "repetition": 0, "ms": 362.09620000590803, "status": 202, "task_id": "46c80c71-517f-444f-8916-22a97a1226bb"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 9, "repetition": 0, "ms": 377.54519999725744, "status": 202, "task_id": "884c0a80-dc99-44a2-8649-d287562e50b5"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 0, "repetition": 1, "ms": 66.54739999794401, "status": 202, "task_id": "11340783-536c-44e8-90ba-8ab299bc5d84"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 2, "repetition": 1, "ms": 72.27710000006482, "status": 202, "task_id": "89892c21-c394-49c9-ae1b-786386c0cbe5"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 3, "repetition": 1, "ms": 58.01190000056522, "status": 202, "task_id": "6da26290-1ecc-4b13-8e33-14e5682d2e4c"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 1, "repetition": 1, "ms": 58.63939999835566, "status": 202, "task_id": "70dafb3d-7c61-4682-b9f2-77d8568f6b86"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 9, "repetition": 1, "ms": 52.0122999951127, "status": 202, "task_id": "51deff45-3e2c-4261-860e-2d8f6c24beb4"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 6, "repetition": 0, "ms": 2356.6503999973065, "status": 202, "task_id": "7a258534-180f-4ee2-9e25-6b38b8a60338"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 5, "repetition": 0, "ms": 2371.816200000467, "status": 202, "task_id": "759a0ea3-addd-4588-a6fc-30c732dab57d"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 4, "repetition": 0, "ms": 2384.6124000046984, "status": 202, "task_id": "678e61fd-24e7-467c-a867-ebe0fb91138d"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 8, "repetition": 0, "ms": 2397.6158000004943, "status": 202, "task_id": "c56a168e-255d-4677-88af-c192ba75f3e8"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 7, "repetition": 0, "ms": 2405.3653000009945, "status": 202, "task_id": "37da6fbf-26e3-4334-9c0c-c352ef542fc8"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 6, "repetition": 1, "ms": 57.31660000310512, "status": 202, "task_id": "ec982de9-77f5-4d6a-9106-98181d60e226"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 5, "repetition": 1, "ms": 57.40079999668524, "status": 202, "task_id": "6d01e18f-f823-498b-bc5d-00f290ca0d05"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 4, "repetition": 1, "ms": 48.96980000194162, "status": 202, "task_id": "95f4162d-b449-480f-8c81-aa4b9076cbb8"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 8, "repetition": 1, "ms": 50.91600000014296, "status": 202, "task_id": "d1daf778-b27b-4425-a981-048da0b3c2b7"}
+{"scenario": "cache_miss", "concurrency": 10, "user": 7, "repetition": 1, "ms": 50.71099999622675, "status": 202, "task_id": "4b9acad8-1314-4957-9e1d-0d27ccf6854e"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 2, "repetition": 0, "ms": 653.5097000014503, "status": 202, "task_id": "e44e0653-1a49-4440-8714-6a0c340592f1"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 4, "repetition": 0, "ms": 759.5298000014736, "status": 202, "task_id": "2c91ba5c-bba0-4d84-ba67-609e66e9de52"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 1, "repetition": 0, "ms": 772.7382000011858, "status": 202, "task_id": "d3ef4b90-5fe8-472a-abfc-b4716c1e8402"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 0, "repetition": 0, "ms": 778.8708000007318, "status": 202, "task_id": "a72658d1-044b-46b9-961e-5432811756be"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 3, "repetition": 0, "ms": 794.1646000035689, "status": 202, "task_id": "76a8abb8-ebe2-4353-9118-b93c43a5423f"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 28, "repetition": 0, "ms": 796.0967999970308, "status": 202, "task_id": "7949261b-6d04-43d1-b48c-753ffabb2ef8"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 16, "repetition": 0, "ms": 809.5209000020986, "status": 202, "task_id": "f17c51d3-08dc-4690-ace9-80aaf3eee6ad"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 17, "repetition": 0, "ms": 822.6619999986724, "status": 202, "task_id": "a35b66a2-502c-4acc-a087-317b605836e1"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 18, "repetition": 0, "ms": 834.5153999980539, "status": 202, "task_id": "7183e173-8359-42a0-b202-1c5c0699221a"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 19, "repetition": 0, "ms": 852.2216999990633, "status": 202, "task_id": "e26fcc59-0877-4cbe-8638-dd26e2e856fa"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 20, "repetition": 0, "ms": 860.5288999970071, "status": 202, "task_id": "37403fd1-8e40-46ec-9b4e-8205fb437e8c"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 22, "repetition": 0, "ms": 870.7231999942451, "status": 202, "task_id": "cf8ba79c-6310-4987-9536-670dd8078dfa"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 21, "repetition": 0, "ms": 883.0563000010443, "status": 202, "task_id": "bce98917-0597-4be5-ae84-97e50fde6563"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 23, "repetition": 0, "ms": 896.3408999989042, "status": 202, "task_id": "660b77e7-5e1a-428b-9013-5f82e138197e"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 24, "repetition": 0, "ms": 911.2789999999222, "status": 202, "task_id": "0f7337a1-4add-4473-b963-3e7592aa30e1"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 25, "repetition": 0, "ms": 914.8700000005192, "status": 202, "task_id": "cf131940-ba3a-416c-84f8-579dd226c615"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 29, "repetition": 0, "ms": 928.6582999993698, "status": 202, "task_id": "1c7ac477-fd9a-4c98-9235-9c723dc4f3fe"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 27, "repetition": 0, "ms": 943.3850000059465, "status": 202, "task_id": "89603f54-5c3c-4fb4-878c-643422cad6d7"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 26, "repetition": 0, "ms": 955.8539999998175, "status": 202, "task_id": "694df3e0-6d2e-4038-8a82-55a1df770ced"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 15, "repetition": 0, "ms": 962.9761000032886, "status": 202, "task_id": "a4e80077-e957-42f9-8904-9f65f11f134c"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 2, "repetition": 1, "ms": 334.9441999962437, "status": 202, "task_id": "aab42a48-6629-472b-a45a-79ebcd5681f9"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 4, "repetition": 1, "ms": 236.03889999503735, "status": 202, "task_id": "d208d48b-72af-4f6f-a2df-2ee3031cd3a4"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 1, "repetition": 1, "ms": 230.61890000099083, "status": 202, "task_id": "f761b596-9175-49ac-89a8-4e002a8c56bc"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 0, "repetition": 1, "ms": 233.1071000007796, "status": 202, "task_id": "85f1a5a3-7ab5-47a8-93c8-7fa180bda1f5"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 3, "repetition": 1, "ms": 226.80759999639122, "status": 202, "task_id": "d0b3c868-c973-4ab0-b065-d758f3e10dd2"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 28, "repetition": 1, "ms": 225.93690000212518, "status": 202, "task_id": "f5a1ec91-023c-43d2-93a4-4d6bb9973b46"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 16, "repetition": 1, "ms": 230.97710000001825, "status": 202, "task_id": "9e60567b-7bd4-47a1-87b6-1e51253606ed"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 17, "repetition": 1, "ms": 227.78739999921527, "status": 202, "task_id": "c86e859f-edf1-4155-a19f-092d88503b5f"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 18, "repetition": 1, "ms": 226.26190000300994, "status": 202, "task_id": "8261ce68-11ee-49d4-8155-ab41e64b794c"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 19, "repetition": 1, "ms": 217.33079999830807, "status": 202, "task_id": "469378c4-f207-4a7a-bb78-1ee3408edbd1"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 20, "repetition": 1, "ms": 217.92809999897145, "status": 202, "task_id": "e278c56a-13e4-4240-ba50-d8dd16e8a2cb"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 22, "repetition": 1, "ms": 217.448899995361, "status": 202, "task_id": "ac259484-f338-4ba0-bf42-dd21fa204a3d"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 21, "repetition": 1, "ms": 215.660999994725, "status": 202, "task_id": "985b3401-4392-440f-a356-10d694aedb2d"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 23, "repetition": 1, "ms": 213.56809999997495, "status": 202, "task_id": "f83d390a-3bda-477f-a2ab-45dc2c10887e"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 24, "repetition": 1, "ms": 207.30829999956768, "status": 202, "task_id": "41c70729-735d-4bdf-864c-b0223f599b3c"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 25, "repetition": 1, "ms": 211.67009999771835, "status": 202, "task_id": "6f3ff1d6-6e40-4a62-a689-29400e15fd02"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 29, "repetition": 1, "ms": 207.12350000394508, "status": 202, "task_id": "c2a0343c-c66d-4782-a829-215aa4fec543"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 27, "repetition": 1, "ms": 201.26449999952456, "status": 202, "task_id": "76d1e998-b167-4d2b-a363-e1f3056ea862"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 26, "repetition": 1, "ms": 204.21849999547703, "status": 202, "task_id": "227369d0-39a6-459d-be5e-33c7cbc28454"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 15, "repetition": 1, "ms": 207.94549999845913, "status": 202, "task_id": "4e22ec19-9fd4-4141-854c-fffb1d23157a"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 5, "repetition": 0, "ms": 2286.0810000056517, "status": 202, "task_id": "1bf0b3c9-0df8-4afb-91e7-57783d0c01da"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 7, "repetition": 0, "ms": 2298.0525999955717, "status": 202, "task_id": "4201600f-c47d-4b1e-90f9-9dbd793c2ee4"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 6, "repetition": 0, "ms": 2313.271699997131, "status": 202, "task_id": "33e768aa-d9f4-45af-a7b1-88f6ced70e76"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 5, "repetition": 1, "ms": 39.41210000630235, "status": 202, "task_id": "62dbe2ba-5929-4031-a2f4-95fe125ba53f"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 7, "repetition": 1, "ms": 38.74370000266936, "status": 202, "task_id": "b98e3b86-e3cc-4119-a080-f5a2f99ed456"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 6, "repetition": 1, "ms": 36.19869999965886, "status": 202, "task_id": "7e3ba9f0-cbee-400a-bb4a-ce155d0eafc9"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 8, "repetition": 0, "ms": 2410.358000000997, "status": 202, "task_id": "f69adbfe-0bcc-4bfc-b8a6-7f2e7268f06e"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 9, "repetition": 0, "ms": 2420.1307999974233, "status": 202, "task_id": "4bdde5cb-def4-4e19-8915-66b6e40cca1d"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 8, "repetition": 1, "ms": 35.354899999219924, "status": 202, "task_id": "104f703b-5439-49b4-ba52-8c49da1a6857"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 9, "repetition": 1, "ms": 32.990300001984, "status": 202, "task_id": "7b183cba-b134-4979-a0ed-db31cd4580b2"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 10, "repetition": 0, "ms": 2464.703500001633, "status": 202, "task_id": "3db54bad-83e5-4b1a-85f7-3d6ef706f1f4"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 10, "repetition": 1, "ms": 37.18160000425996, "status": 202, "task_id": "09df433a-b7c5-43e4-806e-a0827ad0e5dc"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 11, "repetition": 0, "ms": 2511.6705000036745, "status": 202, "task_id": "af12fb1c-9fef-4c6b-be11-39902bda1336"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 11, "repetition": 1, "ms": 29.150800000934396, "status": 202, "task_id": "f693a0c4-500a-4a43-b33f-808776457aee"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 12, "repetition": 0, "ms": 2572.779599999194, "status": 202, "task_id": "beefab41-1978-451a-8511-d4d10946ad2f"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 12, "repetition": 1, "ms": 32.17379999841796, "status": 202, "task_id": "af7e2282-0097-400f-896c-1e82bb0292e8"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 13, "repetition": 0, "ms": 2665.933000003861, "status": 202, "task_id": "47ec5a8e-4cc0-4c8d-9ba3-5b1066304eed"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 14, "repetition": 0, "ms": 2682.8619000007166, "status": 202, "task_id": "67362ac6-bdf4-420c-82bc-0452694e9708"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 13, "repetition": 1, "ms": 32.33430000545923, "status": 202, "task_id": "71493974-6703-43fc-a0b7-77292944e297"}
+{"scenario": "cache_miss", "concurrency": 30, "user": 14, "repetition": 1, "ms": 37.699000000429805, "status": 202, "task_id": "61f3ab70-f7df-43e3-abe9-1cdc7457a5dd"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 4, "repetition": 0, "ms": 696.1012000028859, "status": 202, "task_id": "03c6b9cc-fcda-4d6d-8370-3af0cdd534d8"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 5, "repetition": 0, "ms": 711.6315000021132, "status": 202, "task_id": "a3390579-3c83-435b-a5c7-c44159e87380"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 1, "repetition": 0, "ms": 723.2890000013867, "status": 202, "task_id": "8eab3e9b-64c3-4416-89c5-6cc22a2f9a15"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 0, "repetition": 0, "ms": 739.7020999997039, "status": 202, "task_id": "848c3055-1717-4252-b375-892731d0bb79"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 2, "repetition": 0, "ms": 742.4116999973194, "status": 202, "task_id": "ec1b94c6-5759-4332-896a-06e21d16231a"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 15, "repetition": 0, "ms": 751.6217000011238, "status": 202, "task_id": "08076af4-a677-488a-9c0a-ff0bf7d70e75"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 16, "repetition": 0, "ms": 764.0992000015103, "status": 202, "task_id": "9796c0b3-fb5c-435d-b644-a047cfdf7846"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 17, "repetition": 0, "ms": 774.1119999991497, "status": 202, "task_id": "d0db2a36-1eaa-47af-98e9-9a6943abc0b6"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 34, "repetition": 0, "ms": 781.5298999994411, "status": 202, "task_id": "9f7b4158-c75d-4104-860f-fad463146534"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 36, "repetition": 0, "ms": 792.2461999987718, "status": 202, "task_id": "768866e0-5b1f-4a28-852b-e72364cda677"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 20, "repetition": 0, "ms": 817.7442000014707, "status": 202, "task_id": "795645bf-4300-49a1-ae47-00284f85cc88"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 21, "repetition": 0, "ms": 825.4034999990836, "status": 202, "task_id": "798f84da-6de2-41c5-892e-33e224fa956d"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 22, "repetition": 0, "ms": 840.3402000039932, "status": 202, "task_id": "3f3749aa-d93d-40a8-b946-360543e55cba"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 23, "repetition": 0, "ms": 843.7101000017719, "status": 202, "task_id": "5edaa878-8aa7-41ce-82bf-16e0d06acdca"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 25, "repetition": 0, "ms": 873.1044000014663, "status": 202, "task_id": "09e0d0c7-e6b2-4ed0-a8d9-547df74822f4"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 24, "repetition": 0, "ms": 893.9675000001444, "status": 202, "task_id": "78041f07-199e-4be4-8f04-0d8f882f783f"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 26, "repetition": 0, "ms": 900.7475999969756, "status": 202, "task_id": "004b0c7b-47af-4b50-a460-04f8bac62b36"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 27, "repetition": 0, "ms": 918.7907000014093, "status": 202, "task_id": "500e2efc-2d5d-4c1a-9f52-156930721d93"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 28, "repetition": 0, "ms": 939.6811999977217, "status": 202, "task_id": "4f38c1fc-24cc-474a-a9ac-a497c2e115d6"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 29, "repetition": 0, "ms": 957.4406999963685, "status": 202, "task_id": "2b093295-eb83-45be-aee5-1dadaa342196"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 30, "repetition": 0, "ms": 962.6693999962299, "status": 202, "task_id": "005bcce0-a215-479b-9739-86e7968153c7"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 31, "repetition": 0, "ms": 980.0402000037138, "status": 202, "task_id": "4b5436e9-4129-4346-9dfe-bce2cb4dee25"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 32, "repetition": 0, "ms": 1008.2221999982721, "status": 202, "task_id": "8c921f5a-6812-42ba-8169-c78ea244d3d2"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 33, "repetition": 0, "ms": 1024.6437000023434, "status": 202, "task_id": "493914c4-40f9-475a-8e11-b0c186390796"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 18, "repetition": 0, "ms": 1034.548799994809, "status": 202, "task_id": "8706dc12-adae-46d9-b933-41a266f88857"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 35, "repetition": 0, "ms": 1058.1420000016806, "status": 202, "task_id": "dd9e2ef2-e81e-4f32-a22e-d06af3fa1ff5"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 19, "repetition": 0, "ms": 1091.8796000041766, "status": 202, "task_id": "a46cd523-6f91-4317-bae3-60ac7ece0ac4"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 37, "repetition": 0, "ms": 1089.0980000040145, "status": 202, "task_id": "5d5ebd79-91d5-44a7-8eda-8a6039da34ff"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 38, "repetition": 0, "ms": 1102.6158000022406, "status": 202, "task_id": "e4fe61ff-4ab2-4e52-8339-3beb4ac370b3"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 39, "repetition": 0, "ms": 1144.6035999979358, "status": 202, "task_id": "5446851b-684b-4ea6-a164-2babac6d8771"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 40, "repetition": 0, "ms": 1162.1786000032444, "status": 202, "task_id": "63a8deba-fef0-4825-986f-02d3a1a30292"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 41, "repetition": 0, "ms": 1165.5329999994137, "status": 202, "task_id": "09871d0e-1019-4399-8750-6d2b35bcad42"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 42, "repetition": 0, "ms": 1197.717899995041, "status": 202, "task_id": "9f27ad4f-b8e6-438a-a473-77cd2b9685a6"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 43, "repetition": 0, "ms": 1218.5094000014942, "status": 202, "task_id": "47417d27-d9e0-4b56-9e8a-3bce13466365"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 44, "repetition": 0, "ms": 1223.7974999952712, "status": 202, "task_id": "69a3cbea-b40f-44b3-8c7f-b2053ed093ab"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 45, "repetition": 0, "ms": 1235.984400002053, "status": 202, "task_id": "3790eea6-5e90-4075-bb60-f1befc2ff1e4"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 46, "repetition": 0, "ms": 1274.3227000028128, "status": 202, "task_id": "b2bfc4eb-1700-4deb-b44d-c6732d3f2dc1"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 47, "repetition": 0, "ms": 1291.605200000049, "status": 202, "task_id": "7850f24f-5886-47c5-9e9e-b75874447b50"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 48, "repetition": 0, "ms": 1295.4014999995707, "status": 202, "task_id": "cfb17c38-ab41-44a4-b83d-46d0ae237e6a"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 49, "repetition": 0, "ms": 1330.214800000249, "status": 202, "task_id": "d632a0c6-e302-4940-ae36-fd62587c11b5"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 4, "repetition": 1, "ms": 674.4472999998834, "status": 202, "task_id": "59a0157b-d2ac-4e30-9f8d-a87b4c9e38be"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 5, "repetition": 1, "ms": 661.8213999972795, "status": 202, "task_id": "bcc5ecc2-1bb7-4db6-bb24-1e6057b75016"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 1, "repetition": 1, "ms": 669.3057999946177, "status": 202, "task_id": "4e34074b-675f-41d3-95c0-7d2342f30a36"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 0, "repetition": 1, "ms": 691.8023999969591, "status": 202, "task_id": "02a9a0c3-4d21-47e2-b00f-2c8aeeb60e65"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 2, "repetition": 1, "ms": 706.604699997115, "status": 202, "task_id": "dc7c75f8-a6e1-416d-a994-53d1cab75d6c"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 15, "repetition": 1, "ms": 695.6451000005472, "status": 202, "task_id": "73df1b7a-d478-4aac-8fd5-e7ecf1f4aa65"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 16, "repetition": 1, "ms": 703.9600999996765, "status": 202, "task_id": "ac1b83f2-6ec7-4d25-bf92-ea493b863921"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 17, "repetition": 1, "ms": 703.3006999990903, "status": 202, "task_id": "b508bb8e-f0b6-4ad9-89e9-40b6fc13583b"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 34, "repetition": 1, "ms": 697.9740000024321, "status": 202, "task_id": "b606064d-9f77-47ca-8565-cb40b3b16e38"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 36, "repetition": 1, "ms": 700.1407999996445, "status": 202, "task_id": "79cdfe8a-62c4-4426-b877-8c70f1d5c07b"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 20, "repetition": 1, "ms": 687.7825000046869, "status": 202, "task_id": "9b40e788-4bdc-47b0-9331-97d2a0f08611"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 21, "repetition": 1, "ms": 688.1027000054019, "status": 202, "task_id": "37646b2e-f36d-40a5-8c0b-652cf41b273c"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 22, "repetition": 1, "ms": 679.3487999966601, "status": 202, "task_id": "742ec5ed-8f06-472d-83ce-04cb0c03d692"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 23, "repetition": 1, "ms": 688.7792999987141, "status": 202, "task_id": "5791c881-0020-4090-bb2d-d2d3f313d84b"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 25, "repetition": 1, "ms": 670.6294999967213, "status": 202, "task_id": "92581bc5-4f6d-4d73-b384-9c7789710ff7"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 24, "repetition": 1, "ms": 665.8888000019942, "status": 202, "task_id": "ce6e7dc0-4555-437a-9d88-160f65d14623"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 26, "repetition": 1, "ms": 667.1833000000333, "status": 202, "task_id": "f24f272f-a34d-41d0-b923-41ce29547467"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 27, "repetition": 1, "ms": 662.8590999971493, "status": 202, "task_id": "e04f4974-243e-4b56-8dd1-62c23d6266ec"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 28, "repetition": 1, "ms": 653.4878000020399, "status": 202, "task_id": "ad5d3eab-6c68-4b32-ba92-8960ae7708c2"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 29, "repetition": 1, "ms": 646.5668000018923, "status": 202, "task_id": "538954d8-75f0-4d3e-b064-8a8d9d41eceb"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 30, "repetition": 1, "ms": 652.3690999965766, "status": 202, "task_id": "430ab02b-38a1-433a-bf2a-7a4b0c943d28"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 31, "repetition": 1, "ms": 648.5157999995863, "status": 202, "task_id": "1957ba0a-2213-49ea-9ab4-94ecb8d6a5a0"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 32, "repetition": 1, "ms": 630.7977999967989, "status": 202, "task_id": "437e6554-9c18-4c19-923f-7343dccfa95e"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 33, "repetition": 1, "ms": 622.08290000126, "status": 202, "task_id": "254e5807-85e7-47d1-87ef-4370f3bd6fad"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 18, "repetition": 1, "ms": 628.5901000010199, "status": 202, "task_id": "8d13adf0-ff62-48d5-9ed0-4ed573624aad"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 35, "repetition": 1, "ms": 616.6792000003625, "status": 202, "task_id": "2e2aa860-f0d9-4c5e-b6fc-7736e8089008"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 19, "repetition": 1, "ms": 598.7141000005067, "status": 202, "task_id": "b2c71325-e682-4c92-a702-dc4059432c6f"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 37, "repetition": 1, "ms": 604.6427999972366, "status": 202, "task_id": "c096767d-0fde-42e3-9c86-cc1015761600"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 38, "repetition": 1, "ms": 601.0153000024729, "status": 202, "task_id": "9557b517-32a4-4886-89c3-15b28408e8fb"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 39, "repetition": 1, "ms": 575.0197999950615, "status": 202, "task_id": "3cf8d902-1dcd-40a8-ab95-194779e894b1"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 40, "repetition": 1, "ms": 568.9256999976351, "status": 202, "task_id": "35af0aae-aeb7-4e6c-b33c-372c097cf8b4"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 41, "repetition": 1, "ms": 579.4972999938182, "status": 202, "task_id": "3a80f435-f857-43ee-88de-15571b320e79"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 42, "repetition": 1, "ms": 551.2477000011131, "status": 202, "task_id": "6f66b4df-4eae-484d-8bce-4083e5592427"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 43, "repetition": 1, "ms": 540.4937999992399, "status": 202, "task_id": "7c9d751e-e999-4393-90ca-bd99a5df3637"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 44, "repetition": 1, "ms": 551.9721000018762, "status": 202, "task_id": "e580eeaf-1e84-45e7-a613-f3ccee38c5e4"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 45, "repetition": 1, "ms": 545.4232000047341, "status": 202, "task_id": "9267260c-0c65-409f-8086-1f38c72b9380"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 46, "repetition": 1, "ms": 514.2074999967008, "status": 202, "task_id": "c753277e-e45b-4f11-a86f-8295d4a561b0"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 47, "repetition": 1, "ms": 505.3007999958936, "status": 202, "task_id": "19ea097b-e4c2-4609-bc7b-a2506cfa73ae"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 48, "repetition": 1, "ms": 512.7896999983932, "status": 202, "task_id": "7bfa2b4a-111b-447f-89d1-60399310247e"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 49, "repetition": 1, "ms": 484.4974000006914, "status": 202, "task_id": "7b5238a0-665a-4374-b459-f6621bc85812"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 6, "repetition": 0, "ms": 2320.198800000071, "status": 202, "task_id": "175b776e-239f-4518-b538-79ebe41c7ed8"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 7, "repetition": 0, "ms": 2327.9879999972763, "status": 202, "task_id": "7b1d3cc2-0f34-4646-a5fd-d2b700a661dc"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 6, "repetition": 1, "ms": 35.995500002172776, "status": 202, "task_id": "9bb532d1-3f95-4bac-85a7-18dbcda7343e"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 7, "repetition": 1, "ms": 34.75150000303984, "status": 202, "task_id": "e60003b4-88be-415c-9c0c-3bf81d733f85"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 3, "repetition": 0, "ms": 2429.3696000022464, "status": 202, "task_id": "74879658-1c99-424e-bd63-d393f821cf8f"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 3, "repetition": 1, "ms": 28.152799997769762, "status": 202, "task_id": "2c56380e-152a-4aff-abee-de7d936e93ae"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 11, "repetition": 0, "ms": 2678.759900001751, "status": 202, "task_id": "befc7a58-f810-445f-b8ee-c83ee9f6878a"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 14, "repetition": 0, "ms": 2694.0017999950214, "status": 202, "task_id": "e84ab6c9-2c3c-48e9-a73f-320ec5ac1f69"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 10, "repetition": 0, "ms": 2699.4718000059947, "status": 202, "task_id": "2d6debf0-7aff-453b-9818-410d4d83e6f1"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 13, "repetition": 0, "ms": 2715.4729000030784, "status": 202, "task_id": "77f5e304-d97d-40f7-9103-e65397ef55cc"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 12, "repetition": 0, "ms": 2729.2172000015853, "status": 202, "task_id": "369e9bfc-fb30-4b35-bc14-275123e01a4a"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 9, "repetition": 0, "ms": 2743.6345999958576, "status": 202, "task_id": "9400c547-def1-4073-8e53-2b95afee5aef"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 8, "repetition": 0, "ms": 2757.907699997304, "status": 202, "task_id": "2e7ef8be-da1f-464d-94da-1e84d2408db9"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 11, "repetition": 1, "ms": 85.17959999880986, "status": 202, "task_id": "2830a011-f448-400d-9813-8e49ea1b951d"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 14, "repetition": 1, "ms": 80.48199999757344, "status": 202, "task_id": "7767c72e-92e2-4096-80bd-5bee87c53e96"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 10, "repetition": 1, "ms": 86.57220000168309, "status": 202, "task_id": "00f27afa-c9fa-4426-8339-c714bde21e6a"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 13, "repetition": 1, "ms": 82.25759999913862, "status": 202, "task_id": "64efe350-3ef9-4a62-a2e8-ad03acc28f5a"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 12, "repetition": 1, "ms": 76.47200000064913, "status": 202, "task_id": "f8604068-34b6-4a1c-89a1-b6c9b1c6bb45"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 9, "repetition": 1, "ms": 74.7447000030661, "status": 202, "task_id": "4296d15c-0e97-4dfa-8d83-a2686e701d22"}
+{"scenario": "cache_miss", "concurrency": 50, "user": 8, "repetition": 1, "ms": 76.17000000027474, "status": 202, "task_id": "d11f015a-4e45-40b6-8236-31909490587d"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 1, "repetition": 0, "ms": 2604.217599997355, "status": 202, "task_id": "d58905bf-c684-49be-8c92-220f0b86e1c9"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 0, "repetition": 0, "ms": 2607.417399995029, "status": 202, "task_id": "afbdeb29-3cc9-4397-b46e-ce1083fe6f22"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 3, "repetition": 0, "ms": 2609.6575999981724, "status": 202, "task_id": "e429947b-ac31-498e-a32a-716afb816563"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 4, "repetition": 0, "ms": 2636.0147000013967, "status": 202, "task_id": "40b1f3eb-c04f-4481-9c84-467b42a2199d"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 2, "repetition": 0, "ms": 30732.15610000625, "status": 202, "task_id": "33cdf0e6-2d19-44ef-8e07-a5f5f52ebf3e"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 21, "repetition": 0, "ms": 60751.11720000132, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 25, "repetition": 0, "ms": 60754.261200003384, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 19, "repetition": 0, "ms": 60760.687800000596, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 23, "repetition": 0, "ms": 60786.276999999245, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 26, "repetition": 0, "ms": 60788.277200001176, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 27, "repetition": 0, "ms": 60799.83489999722, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 24, "repetition": 0, "ms": 60804.66439999873, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 36, "repetition": 0, "ms": 60803.385200000776, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 31, "repetition": 0, "ms": 60806.702500005485, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 38, "repetition": 0, "ms": 60811.49699999514, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 32, "repetition": 0, "ms": 60815.70500000089, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 33, "repetition": 0, "ms": 60820.98379999661, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 40, "repetition": 0, "ms": 60820.34019999992, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 28, "repetition": 0, "ms": 60825.05989999481, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 39, "repetition": 0, "ms": 60823.48350000393, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 22, "repetition": 0, "ms": 60837.7940000064, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 35, "repetition": 0, "ms": 60848.96220000519, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 34, "repetition": 0, "ms": 60851.967200003855, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 37, "repetition": 0, "ms": 60859.93589999998, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 30, "repetition": 0, "ms": 60863.8323999985, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 29, "repetition": 0, "ms": 60866.029299999354, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 43, "repetition": 0, "ms": 60864.0482999981, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 42, "repetition": 0, "ms": 60865.49599999853, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 44, "repetition": 0, "ms": 60866.492299996025, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 41, "repetition": 0, "ms": 60868.53490000067, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 45, "repetition": 0, "ms": 60869.958999996015, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 47, "repetition": 0, "ms": 60876.959300003364, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 46, "repetition": 0, "ms": 60879.804199998034, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 48, "repetition": 0, "ms": 60881.12009999895, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 51, "repetition": 0, "ms": 60894.33640000061, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 49, "repetition": 0, "ms": 60908.45760000229, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 50, "repetition": 0, "ms": 60909.37159999885, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 54, "repetition": 0, "ms": 60909.51070000301, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 53, "repetition": 0, "ms": 60910.826300001645, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 52, "repetition": 0, "ms": 60912.44460000598, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 55, "repetition": 0, "ms": 60912.99860000436, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 57, "repetition": 0, "ms": 60913.55569999723, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 56, "repetition": 0, "ms": 60915.359999999055, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 58, "repetition": 0, "ms": 60917.25430000224, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 59, "repetition": 0, "ms": 60918.05409999506, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 60, "repetition": 0, "ms": 60933.32979999832, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 61, "repetition": 0, "ms": 60935.01639999886, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 64, "repetition": 0, "ms": 60934.66679999983, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 65, "repetition": 0, "ms": 60935.35459999839, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 62, "repetition": 0, "ms": 60938.19990000338, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 63, "repetition": 0, "ms": 60938.95299999713, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 66, "repetition": 0, "ms": 60938.70329999481, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 74, "repetition": 0, "ms": 60936.28860000172, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 79, "repetition": 0, "ms": 60935.336099995766, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 70, "repetition": 0, "ms": 60939.69329999527, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 69, "repetition": 0, "ms": 60952.32269999542, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 75, "repetition": 0, "ms": 60951.19440000417, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 67, "repetition": 0, "ms": 60962.01880000444, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 68, "repetition": 0, "ms": 60963.146800000686, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 72, "repetition": 0, "ms": 60962.53550000256, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 76, "repetition": 0, "ms": 60961.79119999579, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 77, "repetition": 0, "ms": 60962.47610000137, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 78, "repetition": 0, "ms": 60963.000799994916, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 71, "repetition": 0, "ms": 60966.60889999475, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 80, "repetition": 0, "ms": 60964.00729999732, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 73, "repetition": 0, "ms": 60967.48839999782, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 85, "repetition": 0, "ms": 60976.389099996595, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 83, "repetition": 0, "ms": 60978.216800001974, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 81, "repetition": 0, "ms": 60989.783299999544, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 82, "repetition": 0, "ms": 60990.25979999715, "status": 503}
+{"scenario": "cache_miss", "concurrency": 100, "user": 8, "repetition": 0, "ms": 61021.81890000065, "status": 202, "task_id": "0ebfff1e-e474-4911-9ddd-78c988c30b74"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 14, "repetition": 0, "ms": 61021.25050000177, "status": 202, "task_id": "7099853e-c688-4df1-9868-1ae48754afd3"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 5, "repetition": 0, "ms": 61036.16769999644, "status": 202, "task_id": "74bdadd0-a20b-4006-826f-dfb595e877d1"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 7, "repetition": 0, "ms": 61041.05210000125, "status": 202, "task_id": "5789bdbd-ab3a-432f-995c-c74d1a88a8b1"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 6, "repetition": 0, "ms": 61075.719799999206, "status": 202, "task_id": "768f26b8-6f86-424c-a96d-e31c322df334"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 16, "repetition": 0, "ms": 61082.77960000123, "status": 202, "task_id": "88ffd1c5-98b7-4a58-b555-296fd3407bb4"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 17, "repetition": 0, "ms": 61455.02879999549, "status": 202, "task_id": "89b06c4d-b390-437a-8956-1cbc31bb37bc"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 11, "repetition": 0, "ms": 61485.88779999409, "status": 202, "task_id": "c2776a25-0d11-4493-97b4-3dce040be327"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 18, "repetition": 0, "ms": 61548.551699997915, "status": 202, "task_id": "f2a9e6bf-c999-44d6-a3e4-261c2082d93b"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 9, "repetition": 0, "ms": 61585.36399999866, "status": 202, "task_id": "01b3b6fc-46ca-4606-bf3f-3a4b36872d3b"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 20, "repetition": 0, "ms": 61658.207100001164, "status": 202, "task_id": "3684f93c-69d8-4d92-9aa9-47bf18fafce1"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 10, "repetition": 0, "ms": 61681.4446999997, "status": 202, "task_id": "d8792ebb-9470-4809-bd28-fe619dbaa9d7"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 12, "repetition": 0, "ms": 61754.16690000566, "status": 202, "task_id": "9eee391c-2e04-4656-b2a1-75202286ed9e"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 13, "repetition": 0, "ms": 61824.77569999901, "status": 202, "task_id": "0425e778-cffb-447d-abcd-4781c2db4961"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 15, "repetition": 0, "ms": 61902.27859999868, "status": 202, "task_id": "37b1747f-bfe7-479e-87b7-2c8d0d228e7c"}
+{"scenario": "cache_miss", "concurrency": 100, "user": 84, "repetition": 0, "ms": 61953.89240000077, "status": 202, "task_id": "da8acbe0-7774-45fa-bf1f-8bc6f1456f1e"}

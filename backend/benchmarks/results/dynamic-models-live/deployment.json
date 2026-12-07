@@ -1,0 +1,13 @@
+{
+  "source": "deployed Docker API, actual external HTTPS",
+  "models": [
+    "deepseek-flash",
+    "deepseek-v4-pro"
+  ],
+  "saved_key_reuse": true,
+  "plaintext_key_returned": false,
+  "health": {
+    "status": "ok",
+    "translator": "pdf2zh"
+  }
+}

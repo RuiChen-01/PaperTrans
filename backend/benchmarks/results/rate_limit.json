@@ -1,0 +1,9 @@
+{
+  "requests": 50,
+  "limit": 7,
+  "window_seconds": 60,
+  "http_statuses": {
+    "200": 7,
+    "429": 43
+  }
+}

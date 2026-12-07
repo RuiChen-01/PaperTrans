@@ -1,0 +1,167 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12 (main, Feb 12 2026, 00:40:26) [MSC v.1944 64 bit (AMD64)]",
+    "cpu_count": 16,
+    "worker": "Celery solo / FakeTranslator 50ms",
+    "database": "MySQL 8.4 Docker",
+    "redis": "Redis 7.4 Docker",
+    "api": "uvicorn one process, actual TCP HTTP",
+    "date": "2026-12-03",
+    "note": "Finite bursts, two requests/user; no real PDF translation"
+  },
+  "queue_probe_e2e_seconds": 0.26008569999976316,
+  "queue_probe_execution_seconds": 0.07800000000133878,
+  "rows": [
+    {
+      "scenario": "cache_hit",
+      "concurrency": 10,
+      "samples": 20,
+      "seconds": 0.5560811999966973,
+      "qps": 35.965970437624556,
+      "mean_ms": 260.0188500000513,
+      "p50_ms": 162.6405999995768,
+      "p95_ms": 400.515200002701,
+      "p99_ms": 400.515200002701,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 20
+      },
+      "distinct_task_ids": 1
+    },
+    {
+      "scenario": "cache_hit",
+      "concurrency": 30,
+      "samples": 60,
+      "seconds": 1.6014550999971107,
+      "qps": 37.465927081007926,
+      "mean_ms": 732.7516966667948,
+      "p50_ms": 720.4075000045123,
+      "p95_ms": 987.0709999959217,
+      "p99_ms": 991.8038000032539,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 60
+      },
+      "distinct_task_ids": 1
+    },
+    {
+      "scenario": "cache_hit",
+      "concurrency": 50,
+      "samples": 100,
+      "seconds": 2.7356929000015953,
+      "qps": 36.55381055378756,
+      "mean_ms": 1217.0290510002087,
+      "p50_ms": 1129.9167000033776,
+      "p95_ms": 1996.2453999978607,
+      "p99_ms": 2190.5888999972376,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 100
+      },
+      "distinct_task_ids": 1
+    },
+    {
+      "scenario": "cache_hit",
+      "concurrency": 100,
+      "samples": 200,
+      "seconds": 3.208089399995515,
+      "qps": 62.34240230346436,
+      "mean_ms": 906.7923050000172,
+      "p50_ms": 777.3187999991933,
+      "p95_ms": 2563.8867000016035,
+      "p99_ms": 2934.9109000031604,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 200
+      },
+      "distinct_task_ids": 1
+    },
+    {
+      "scenario": "cache_miss",
+      "concurrency": 10,
+      "samples": 20,
+      "seconds": 0.37529060000088066,
+      "qps": 53.29203555845275,
+      "mean_ms": 168.4651000003214,
+      "p50_ms": 148.2426000002306,
+      "p95_ms": 288.9380999986315,
+      "p99_ms": 288.9380999986315,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 20
+      },
+      "distinct_task_ids": 20
+    },
+    {
+      "scenario": "cache_miss",
+      "concurrency": 30,
+      "samples": 60,
+      "seconds": 1.8913077000033809,
+      "qps": 31.724081702777788,
+      "mean_ms": 824.5963166673997,
+      "p50_ms": 743.7186000024667,
+      "p95_ms": 1623.7198999951943,
+      "p99_ms": 1626.5130000028876,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 60
+      },
+      "distinct_task_ids": 60
+    },
+    {
+      "scenario": "cache_miss",
+      "concurrency": 50,
+      "samples": 100,
+      "seconds": 2.3072538999986136,
+      "qps": 43.3415672198279,
+      "mean_ms": 998.0551559999003,
+      "p50_ms": 830.6398999993689,
+      "p95_ms": 1839.1128000002936,
+      "p99_ms": 1922.9212999998708,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 100
+      },
+      "distinct_task_ids": 100
+    },
+    {
+      "scenario": "cache_miss",
+      "concurrency": 100,
+      "samples": 200,
+      "seconds": 4.544205199999851,
+      "qps": 44.01209698893143,
+      "mean_ms": 1944.2646219997914,
+      "p50_ms": 1616.589400000521,
+      "p95_ms": 3669.497200004116,
+      "p99_ms": 3776.794699995662,
+      "success_rate": 1.0,
+      "statuses": {
+        "202": 200
+      },
+      "distinct_task_ids": 200
+    }
+  ],
+  "metrics_at_end_of_submission": {
+    "tasks": {
+      "PENDING": 304,
+      "SUCCESS": 76,
+      "RUNNING": 1
+    },
+    "execution_seconds": 6.823000000003958,
+    "cache_hits": 380,
+    "failure_reasons": {},
+    "success_rate": 1.0
+  },
+  "queue_drain_seconds": 38.17439020000165,
+  "final_metrics": {
+    "tasks": {
+      "SUCCESS": 381
+    },
+    "execution_seconds": 33.75599999995757,
+    "cache_hits": 380,
+    "failure_reasons": {},
+    "success_rate": 1.0
+  },
+  "queue_all_complete": true
+}

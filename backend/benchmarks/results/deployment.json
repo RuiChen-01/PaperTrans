@@ -1,0 +1,9 @@
+{
+  "health": {
+    "status": "ok",
+    "translator": "pdf2zh"
+  },
+  "health_status": 200,
+  "swagger_status": 200,
+  "openapi_status": 200
+}

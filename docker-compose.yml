@@ -1,0 +1,122 @@
+name: papertrans
+x-backend: &backend
+  image: papertrans:local
+  build:
+    context: ./backend
+    target: production
+  environment: &environment
+    DATABASE_URL: mysql+pymysql://papertrans:${MYSQL_PASSWORD:-papertrans}@mysql:3306/papertrans
+    REDIS_URL: redis://redis:6379/0
+    STORAGE_DIR: /app/storage
+    JWT_SECRET: ${JWT_SECRET:-development-only-change-this-secret-32chars}
+    ENVIRONMENT: ${ENVIRONMENT:-development}
+    OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+    DEFAULT_MODEL: ${DEFAULT_MODEL:-}
+    DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+    KIMI_API_KEY: ${KIMI_API_KEY:-}
+    MOONSHOT_API_KEY: ${MOONSHOT_API_KEY:-}
+    COMPATIBLE_API_KEY: ${COMPATIBLE_API_KEY:-}
+    COMPATIBLE_BASE_URL: ${COMPATIBLE_BASE_URL:-}
+    COMPATIBLE_DEFAULT_MODEL: ${COMPATIBLE_DEFAULT_MODEL:-}
+    CREDENTIAL_ENCRYPTION_KEY: ${CREDENTIAL_ENCRYPTION_KEY:-}
+    MODEL_REQUEST_TIMEOUT: ${MODEL_REQUEST_TIMEOUT:-15}
+    ALLOW_PRIVATE_MODEL_ENDPOINTS: ${ALLOW_PRIVATE_MODEL_ENDPOINTS:-false}
+    MODEL_ENDPOINT_ALLOWED_CIDRS: ${MODEL_ENDPOINT_ALLOWED_CIDRS:-}
+    TRANSLATOR: ${TRANSLATOR:-pdf2zh}
+    TEST_MODE: ${TEST_MODE:-false}
+    RATE_LIMIT: ${RATE_LIMIT:-60}
+    MAX_ACTIVE_TASKS: ${MAX_ACTIVE_TASKS:-3}
+    TASK_TIMEOUT: ${TASK_TIMEOUT:-900}
+    MAX_ATTEMPTS: ${MAX_ATTEMPTS:-3}
+    MAX_UPLOAD_BYTES: ${MAX_UPLOAD_BYTES:-31457280}
+    MAX_PAGES: ${MAX_PAGES:-300}
+    RATE_WINDOW: ${RATE_WINDOW:-60}
+    LEASE_SECONDS: ${LEASE_SECONDS:-45}
+    RETRY_BASE: ${RETRY_BASE:-5}
+    JWT_MINUTES: ${JWT_MINUTES:-60}
+    ENGINE_VERSION: ${ENGINE_VERSION:-pdf2zh-1.9.11-adapter-1}
+  volumes:
+    - storage:/app/storage
+  depends_on:
+    migrate:
+      condition: service_completed_successfully
+    redis:
+      condition: service_healthy
+  restart: unless-stopped
+services:
+  frontend:
+    image: papertrans-web:local
+    build: ./frontend
+    ports:
+      - '127.0.0.1:${WEB_PORT:-8000}:80'
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: papertrans
+      MYSQL_USER: papertrans
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-papertrans}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-local-root-change-me}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    ports:
+      - '127.0.0.1:${MYSQL_PORT:-23306}:3306'
+    healthcheck:
+      test: ['CMD-SHELL', 'MYSQL_PWD=$$MYSQL_PASSWORD mysql -u papertrans -D papertrans -e "SELECT 1"']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  redis:
+    image: redis:7.4-alpine
+    command: redis-server --appendonly yes --maxmemory-policy noeviction
+    volumes:
+      - redis-data:/data
+    ports:
+      - '127.0.0.1:${REDIS_PORT:-26379}:6379'
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  migrate:
+    image: papertrans:local
+    build: ./backend
+    environment: *environment
+    command: uv run alembic upgrade head
+    depends_on:
+      mysql:
+        condition: service_healthy
+  api:
+    <<: *backend
+    ports:
+      - '127.0.0.1:${API_PORT:-8002}:8000'
+    healthcheck:
+      test: ['CMD', 'python', '-c', 'import urllib.request; urllib.request.urlopen("http://localhost:8000/health")']
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  worker:
+    <<: *backend
+    command: uv run celery -A app.workers.celery_app:celery_app worker --loglevel=WARNING --concurrency=2
+    healthcheck:
+      test: ['CMD-SHELL', 'celery -A app.workers.celery_app:celery_app inspect ping --destination celery@$$HOSTNAME --timeout 5']
+      interval: 30s
+      timeout: 10s
+      retries: 3
+  beat:
+    <<: *backend
+    command: uv run celery -A app.workers.celery_app:celery_app beat --loglevel=WARNING --schedule /app/storage/celerybeat-schedule
+    healthcheck:
+      test: ['CMD', 'python', '-c', 'import os,time; assert time.time()-os.stat("/app/storage/celerybeat-schedule").st_mtime < 600']
+      interval: 60s
+      start_period: 60s
+      timeout: 5s
+      retries: 3
+volumes:
+  mysql-data:
+  redis-data:
+  storage:

@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-12-03T14:21:28.572719+08:00",
+  "source": "actual external API over HTTPS; no fake model responses",
+  "base_url": "https://api.deepseek.com",
+  "checks": {
+    "discovery": {
+      "base_url": "https://api.deepseek.com",
+      "models": [
+        "deepseek-flash",
+        "deepseek-v4-pro"
+      ],
+      "truncated": false,
+      "count": 2,
+      "elapsed_ms": 469
+    },
+    "connection": {
+      "connected": true,
+      "model_count": 2
+    },
+    "invalid_key": {
+      "status": 422,
+      "code": "upstream_unauthorized"
+    },
+    "wrong_path": {
+      "status": 422,
+      "code": "models_not_supported"
+    },
+    "invalid_url": {
+      "status": 422,
+      "code": "invalid_base_url"
+    },
+    "timeout": {
+      "scope": "gateway actual HTTPS connection with 1ms timeout",
+      "code": "model_request_timeout"
+    },
+    "save_and_reuse_credential": true,
+    "credential_change_invalidates_models": true,
+    "manual_model_save": true
+  },
+  "translation": {
+    "status": "SUCCESS",
+    "stage": "completed",
+    "error": null,
+    "model": "deepseek-flash",
+    "duration": 49.625,
+    "attempts": 1,
+    "contains_chinese": true,
+    "pages": 1
+  }
+}
